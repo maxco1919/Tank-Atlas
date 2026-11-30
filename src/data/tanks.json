@@ -1,0 +1,3010 @@
+[
+  {
+    "id": "mark-i-1916",
+    "name": "Mark I 坦克",
+    "nativeName": "Mark I",
+    "country": "GBR",
+    "year": 1916,
+    "endYear": 1918,
+    "class": "heavy",
+    "status": "service",
+    "tier": "A",
+    "production": 150,
+    "speed": {
+      "road": 6,
+      "offroad": 3
+    },
+    "armor": {
+      "hullFront": 6,
+      "hullSide": 6,
+      "hullRear": 6,
+      "turretFront": 6
+    },
+    "firepower": {
+      "gunName": "57mm QF 6磅炮",
+      "caliberMm": 57,
+      "penetrationMm": 15,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 105,
+      "weightT": 28.4,
+      "rangeKm": 40
+    },
+    "crew": {
+      "count": 8,
+      "roles": [
+        "车长",
+        "驾驶员",
+        "制动员",
+        "炮手",
+        "装填手",
+        "机枪手"
+      ]
+    },
+    "features": [
+      "世界上首批实用坦克之一",
+      "菱形车体用于跨越战壕",
+      "两侧炮塔安装机枪"
+    ],
+    "image": {
+      "path": "images/tanks/mark-i-1916.webp",
+      "caption": "Mark I 坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mark_I_tank",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mark I tank",
+        "url": "https://en.wikipedia.org/wiki/Mark_I_tank"
+      }
+    ],
+    "description": "英国在一战索姆河战役中首次投入的坦克，开启了装甲作战时代。"
+  },
+  {
+    "id": "renault-ft-1917",
+    "name": "雷诺 FT-17",
+    "nativeName": "Renault FT",
+    "country": "FRA",
+    "year": 1917,
+    "endYear": 1945,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 3700,
+    "speed": {
+      "road": 7,
+      "offroad": 4
+    },
+    "armor": {
+      "hullFront": 16,
+      "hullSide": 8,
+      "hullRear": 8,
+      "turretFront": 16
+    },
+    "firepower": {
+      "gunName": "37mm M1916",
+      "caliberMm": 37,
+      "penetrationMm": 20,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 39,
+      "weightT": 6.5,
+      "rangeKm": 35
+    },
+    "crew": {
+      "count": 2,
+      "roles": [
+        "车长",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "首创现代坦克布局：前置发动机、后置战斗室",
+      "独立旋转炮塔",
+      "大规模生产并广泛出口"
+    ],
+    "image": {
+      "path": "images/tanks/renault-ft-1917.webp",
+      "caption": "雷诺 FT-17 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Renault_FT",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Renault FT",
+        "url": "https://en.wikipedia.org/wiki/Renault_FT"
+      }
+    ],
+    "description": "法国一战轻型坦克，确立了此后百年坦克的基本构型。"
+  },
+  {
+    "id": "vickers-medium-c-1925",
+    "name": "维克斯中型坦克 C 型",
+    "country": "GBR",
+    "year": 1925,
+    "endYear": 1940,
+    "class": "medium",
+    "status": "service",
+    "tier": "B",
+    "production": 500,
+    "speed": {
+      "road": 24,
+      "offroad": 12
+    },
+    "armor": {
+      "hullFront": 6,
+      "hullSide": 6,
+      "hullRear": 6,
+      "turretFront": 6
+    },
+    "firepower": {
+      "gunName": "47mm QF",
+      "caliberMm": 47,
+      "penetrationMm": 25,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 90,
+      "weightT": 12.5,
+      "rangeKm": 160
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "英国维克斯中型坦克",
+      "多炮塔设计早期尝试",
+      "主要用于训练与演习"
+    ],
+    "image": {
+      "path": "images/tanks/vickers-medium-c-1925.webp",
+      "caption": "维克斯中型坦克 C 型 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/维克斯中型坦克_C_型",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 维克斯中型坦克 C 型",
+        "url": "https://en.wikipedia.org/wiki/维克斯中型坦克_C_型"
+      }
+    ],
+    "description": "英国战间期维克斯中型坦克，探索多炮塔与无线电指挥。"
+  },
+  {
+    "id": "t-26-1931",
+    "name": "T-26 轻型坦克",
+    "nativeName": "Т-26",
+    "country": "URS",
+    "year": 1931,
+    "endYear": 1945,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 10000,
+    "speed": {
+      "road": 30,
+      "offroad": 16
+    },
+    "armor": {
+      "hullFront": 15,
+      "hullSide": 10,
+      "hullRear": 10,
+      "turretFront": 15
+    },
+    "firepower": {
+      "gunName": "45mm 20-K",
+      "caliberMm": 45,
+      "penetrationMm": 30,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 90,
+      "weightT": 9.7,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "苏联首款量产坦克",
+      "基于英国维克斯六吨车改进",
+      "西班牙内战与苏日冲突中广泛使用"
+    ],
+    "image": {
+      "path": "images/tanks/t-26-1931.webp",
+      "caption": "T-26 轻型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T-26",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-26",
+        "url": "https://en.wikipedia.org/wiki/T-26"
+      }
+    ],
+    "description": "苏联1930年代主力轻型坦克，产量超过一万辆。"
+  },
+  {
+    "id": "type-95-ha-go-1935",
+    "name": "九五式轻战车 哈号",
+    "nativeName": "九五式軽戦車 ハ号",
+    "country": "JPN",
+    "year": 1935,
+    "endYear": 1945,
+    "class": "light",
+    "status": "service",
+    "tier": "B",
+    "production": 1250,
+    "speed": {
+      "road": 48,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 12,
+      "hullSide": 10,
+      "hullRear": 8,
+      "turretFront": 12
+    },
+    "firepower": {
+      "gunName": "37mm 九四式",
+      "caliberMm": 37,
+      "penetrationMm": 25,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 120,
+      "weightT": 7.4,
+      "rangeKm": 250
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "高机动性轻型坦克",
+      "柴油发动机降低火灾风险",
+      "太平洋战场常见"
+    ],
+    "image": {
+      "path": "images/tanks/type-95-ha-go-1935.webp",
+      "caption": "九五式轻战车 哈号 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Type_95_Ha-Go",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Type 95 Ha-Go",
+        "url": "https://en.wikipedia.org/wiki/Type_95_Ha-Go"
+      }
+    ],
+    "description": "日本陆军二战期间主力轻型坦克，以机动性见长。"
+  },
+  {
+    "id": "light-tank-mk-vi-1936",
+    "name": "轻型坦克 Mk VI",
+    "country": "GBR",
+    "year": 1936,
+    "endYear": 1942,
+    "class": "light",
+    "status": "service",
+    "tier": "B",
+    "production": 1300,
+    "speed": {
+      "road": 56,
+      "offroad": 30
+    },
+    "armor": {
+      "hullFront": 14,
+      "hullSide": 8,
+      "hullRear": 8,
+      "turretFront": 14
+    },
+    "firepower": {
+      "gunName": "12.7mm 通用机枪",
+      "caliberMm": 12.7,
+      "penetrationMm": 15,
+      "rateOfFireRpm": 60
+    },
+    "mobility": {
+      "enginePowerHp": 70,
+      "weightT": 5.6,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "英国战间轻型坦克",
+      "高速适合侦察",
+      "装甲薄弱"
+    ],
+    "image": {
+      "path": "images/tanks/light-tank-mk-vi-1936.webp",
+      "caption": "轻型坦克 Mk VI · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/轻型坦克_Mk_VI",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 轻型坦克 Mk VI",
+        "url": "https://en.wikipedia.org/wiki/轻型坦克_Mk_VI"
+      }
+    ],
+    "description": "英国战间最后一批轻型坦克，速度快但防护有限。"
+  },
+  {
+    "id": "panzer-ii-1937",
+    "name": "二号坦克",
+    "country": "DEU",
+    "year": 1937,
+    "endYear": 1943,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 1900,
+    "speed": {
+      "road": 40,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 30,
+      "hullSide": 15,
+      "hullRear": 15,
+      "turretFront": 30
+    },
+    "firepower": {
+      "gunName": "20mm KwK 30",
+      "caliberMm": 20,
+      "penetrationMm": 25,
+      "rateOfFireRpm": 15
+    },
+    "mobility": {
+      "enginePowerHp": 140,
+      "weightT": 9.5,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "早期主力轻型坦克",
+      "20mm机关炮",
+      "波兰与法国战役主力"
+    ],
+    "image": {
+      "path": "images/tanks/panzer-ii-1937.webp",
+      "caption": "二号坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/二号坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 二号坦克",
+        "url": "https://en.wikipedia.org/wiki/二号坦克"
+      }
+    ],
+    "description": "德国战间轻型坦克，是闪电战初期的重要装备。"
+  },
+  {
+    "id": "type-97-chi-ha-1938",
+    "name": "九七式中战车",
+    "country": "JPN",
+    "year": 1938,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 1200,
+    "speed": {
+      "road": 38,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 25,
+      "hullSide": 20,
+      "hullRear": 20,
+      "turretFront": 30
+    },
+    "firepower": {
+      "gunName": "57mm 九七式",
+      "caliberMm": 57,
+      "penetrationMm": 35,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 170,
+      "weightT": 15.8,
+      "rangeKm": 170
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "日本二战主力中型坦克",
+      "柴油发动机",
+      "57mm低初速炮"
+    ],
+    "image": {
+      "path": "images/tanks/type-97-chi-ha-1938.webp",
+      "caption": "九七式中战车 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/九七式中战车",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 九七式中战车",
+        "url": "https://en.wikipedia.org/wiki/九七式中战车"
+      }
+    ],
+    "description": "日本陆军二战主力中型坦克，中国战场与太平洋战场常见。"
+  },
+  {
+    "id": "lt-vz-38-1939",
+    "name": "38(t) 轻型坦克",
+    "country": "CZE",
+    "year": 1939,
+    "endYear": 1945,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 1400,
+    "speed": {
+      "road": 42,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 30,
+      "hullSide": 15,
+      "hullRear": 15,
+      "turretFront": 25
+    },
+    "firepower": {
+      "gunName": "37mm KwK 38(t)",
+      "caliberMm": 37,
+      "penetrationMm": 35,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 150,
+      "weightT": 9.7,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "捷克制轻型坦克",
+      "德军广泛使用并改装为自行火炮",
+      "可靠性良好"
+    ],
+    "image": {
+      "path": "images/tanks/lt-vz-38-1939.webp",
+      "caption": "38(t) 轻型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/38_t_轻型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 38(t) 轻型坦克",
+        "url": "https://en.wikipedia.org/wiki/38_t_轻型坦克"
+      }
+    ],
+    "description": "原为捷克斯洛伐克 LT vz.38，德军占领后大量使用。"
+  },
+  {
+    "id": "panzer-iii-1939",
+    "name": "三号坦克",
+    "country": "DEU",
+    "year": 1939,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 5700,
+    "speed": {
+      "road": 40,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 30,
+      "hullSide": 30,
+      "hullRear": 30,
+      "turretFront": 30
+    },
+    "firepower": {
+      "gunName": "50mm KwK 38",
+      "caliberMm": 50,
+      "penetrationMm": 45,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 320,
+      "weightT": 23,
+      "rangeKm": 175
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "早期德军主力中型坦克",
+      "50mm炮",
+      "五人车组分工"
+    ],
+    "image": {
+      "path": "images/tanks/panzer-iii-1939.webp",
+      "caption": "三号坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/三号坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 三号坦克",
+        "url": "https://en.wikipedia.org/wiki/三号坦克"
+      }
+    ],
+    "description": "德国早期中型坦克，波兰与法国战役的核心力量。"
+  },
+  {
+    "id": "panzer-iv-1939",
+    "name": "四号坦克",
+    "country": "DEU",
+    "year": 1939,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 8500,
+    "speed": {
+      "road": 38,
+      "offroad": 18
+    },
+    "armor": {
+      "hullFront": 30,
+      "hullSide": 20,
+      "hullRear": 20,
+      "turretFront": 30
+    },
+    "firepower": {
+      "gunName": "75mm KwK 37",
+      "caliberMm": 75,
+      "penetrationMm": 40,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 320,
+      "weightT": 25,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "德军二战主力坦克",
+      "长服役期与多型号改进",
+      "后期型换装长管75mm炮"
+    ],
+    "image": {
+      "path": "images/tanks/panzer-iv-1939.webp",
+      "caption": "四号坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/四号坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 四号坦克",
+        "url": "https://en.wikipedia.org/wiki/四号坦克"
+      }
+    ],
+    "description": "德国二战中唯一全程量产的中型坦克，被称为“德军战马”。"
+  },
+  {
+    "id": "matilda-ii-1940",
+    "name": "玛蒂尔达 II 步兵坦克",
+    "country": "GBR",
+    "year": 1940,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 2987,
+    "speed": {
+      "road": 24,
+      "offroad": 12
+    },
+    "armor": {
+      "hullFront": 78,
+      "hullSide": 70,
+      "hullRear": 55,
+      "turretFront": 75
+    },
+    "firepower": {
+      "gunName": "40mm QF 2磅炮",
+      "caliberMm": 40,
+      "penetrationMm": 45,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 190,
+      "weightT": 27,
+      "rangeKm": 65
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "厚重装甲",
+      "北非战场抵御意军",
+      "机动性与续航有限"
+    ],
+    "image": {
+      "path": "images/tanks/matilda-ii-1940.webp",
+      "caption": "玛蒂尔达 II 步兵坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/玛蒂尔达_II_步兵坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 玛蒂尔达 II 步兵坦克",
+        "url": "https://en.wikipedia.org/wiki/玛蒂尔达_II_步兵坦克"
+      }
+    ],
+    "description": "英国步兵坦克，以厚重装甲在北非战场著称。"
+  },
+  {
+    "id": "t-34-1940",
+    "name": "T-34/76 中型坦克",
+    "nativeName": "Т-34",
+    "country": "URS",
+    "year": 1940,
+    "endYear": 1958,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 84000,
+    "speed": {
+      "road": 54,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 45,
+      "hullSide": 40,
+      "hullRear": 40,
+      "turretFront": 52
+    },
+    "firepower": {
+      "gunName": "D-30 76.2mm",
+      "caliberMm": 76.2,
+      "penetrationMm": 90,
+      "rateOfFireRpm": 8,
+      "ammoCapacity": 77
+    },
+    "mobility": {
+      "enginePowerHp": 500,
+      "weightT": 26.5,
+      "rangeKm": 300
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "dimensions": {
+      "lengthM": 6.68,
+      "widthM": 3,
+      "heightM": 2.45
+    },
+    "features": [
+      "倾斜装甲",
+      "宽履带适应泥雪地形",
+      "柴油发动机 V-2",
+      "76.2mm 高初速炮"
+    ],
+    "image": {
+      "path": "images/tanks/t-34-1940.webp",
+      "caption": "T-34/76 中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T-34",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-34",
+        "url": "https://en.wikipedia.org/wiki/T-34"
+      }
+    ],
+    "description": "苏联二战代表性中型坦克，以倾斜装甲与高机动性著称。"
+  },
+  {
+    "id": "valentine-1940",
+    "name": "瓦伦丁步兵坦克",
+    "country": "GBR",
+    "year": 1940,
+    "endYear": 1955,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 8275,
+    "speed": {
+      "road": 24,
+      "offroad": 12
+    },
+    "armor": {
+      "hullFront": 60,
+      "hullSide": 40,
+      "hullRear": 40,
+      "turretFront": 60
+    },
+    "firepower": {
+      "gunName": "40mm QF 2磅炮",
+      "caliberMm": 40,
+      "penetrationMm": 45,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 135,
+      "weightT": 17.3,
+      "rangeKm": 140
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "产量最高的英国坦克",
+      "可靠性好",
+      "租借法案援苏"
+    ],
+    "image": {
+      "path": "images/tanks/valentine-1940.webp",
+      "caption": "瓦伦丁步兵坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/瓦伦丁步兵坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 瓦伦丁步兵坦克",
+        "url": "https://en.wikipedia.org/wiki/瓦伦丁步兵坦克"
+      }
+    ],
+    "description": "英国产量最高的坦克，通过租借法案大量援助苏联。"
+  },
+  {
+    "id": "m3-lee-1941",
+    "name": "M3 李中型坦克",
+    "nativeName": "M3 Lee",
+    "country": "USA",
+    "year": 1941,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "B",
+    "production": 6258,
+    "speed": {
+      "road": 42,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 51,
+      "hullSide": 38,
+      "hullRear": 38,
+      "turretFront": 38
+    },
+    "firepower": {
+      "gunName": "37mm M5 / 75mm M2",
+      "caliberMm": 75,
+      "penetrationMm": 70,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 340,
+      "weightT": 27.9,
+      "rangeKm": 280
+    },
+    "crew": {
+      "count": 7,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手",
+        "无线电员",
+        "机枪手"
+      ]
+    },
+    "features": [
+      "双层火炮布局",
+      "车体75mm炮与小型37mm炮塔",
+      "通过租借法案大量援外"
+    ],
+    "image": {
+      "path": "images/tanks/m3-lee-1941.webp",
+      "caption": "M3 李中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M3_Lee",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M3 Lee",
+        "url": "https://en.wikipedia.org/wiki/M3_Lee"
+      }
+    ],
+    "description": "美国二战早期中型坦克，在谢尔曼服役前承担主力角色。"
+  },
+  {
+    "id": "m3-stuart-1941",
+    "name": "M3 斯图亚特轻型坦克",
+    "country": "USA",
+    "year": 1941,
+    "endYear": 1945,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 22000,
+    "speed": {
+      "road": 58,
+      "offroad": 30
+    },
+    "armor": {
+      "hullFront": 38,
+      "hullSide": 25,
+      "hullRear": 25,
+      "turretFront": 38
+    },
+    "firepower": {
+      "gunName": "37mm M5",
+      "caliberMm": 37,
+      "penetrationMm": 40,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 250,
+      "weightT": 12.9,
+      "rangeKm": 330
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "美国轻型坦克",
+      "高机动性",
+      "北非与太平洋战场使用"
+    ],
+    "image": {
+      "path": "images/tanks/m3-stuart-1941.webp",
+      "caption": "M3 斯图亚特轻型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M3_斯图亚特轻型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M3 斯图亚特轻型坦克",
+        "url": "https://en.wikipedia.org/wiki/M3_斯图亚特轻型坦克"
+      }
+    ],
+    "description": "美国二战轻型坦克，以机械可靠性与速度见长。"
+  },
+  {
+    "id": "semovente-75-18-1941",
+    "name": " Semovente da 75/18",
+    "country": "ITA",
+    "year": 1941,
+    "endYear": 1945,
+    "class": "tank-destroyer",
+    "status": "service",
+    "tier": "B",
+    "production": 780,
+    "speed": {
+      "road": 32,
+      "offroad": 15
+    },
+    "armor": {
+      "hullFront": 50,
+      "hullSide": 30,
+      "hullRear": 25,
+      "turretFront": 50
+    },
+    "firepower": {
+      "gunName": "75mm da 18",
+      "caliberMm": 75,
+      "penetrationMm": 70,
+      "rateOfFireRpm": 4
+    },
+    "mobility": {
+      "enginePowerHp": 125,
+      "weightT": 14.7,
+      "rangeKm": 180
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "意大利突击炮",
+      "低矮车体",
+      "基于M13/40底盘"
+    ],
+    "image": {
+      "path": "images/tanks/semovente-75-18-1941.webp",
+      "caption": " Semovente da 75/18 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/_Semovente_da_75_18",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia:  Semovente da 75/18",
+        "url": "https://en.wikipedia.org/wiki/_Semovente_da_75_18"
+      }
+    ],
+    "description": "意大利二战突击炮，兼具支援与反坦克任务。"
+  },
+  {
+    "id": "m4-sherman-1942",
+    "name": "M4 谢尔曼中型坦克",
+    "nativeName": "M4 Sherman",
+    "country": "USA",
+    "year": 1942,
+    "endYear": 1955,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 49000,
+    "speed": {
+      "road": 40,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 51,
+      "hullSide": 38,
+      "hullRear": 38,
+      "turretFront": 76
+    },
+    "firepower": {
+      "gunName": "75mm M3",
+      "caliberMm": 75,
+      "penetrationMm": 90,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 400,
+      "weightT": 30,
+      "rangeKm": 240
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "副驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "高可靠性与易于维修",
+      "大量改型与衍生车辆",
+      "火炮稳定器提升行进间射击能力"
+    ],
+    "image": {
+      "path": "images/tanks/m4-sherman-1942.webp",
+      "caption": "M4 谢尔曼中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M4_Sherman",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M4 Sherman",
+        "url": "https://en.wikipedia.org/wiki/M4_Sherman"
+      }
+    ],
+    "description": "二战中产量最高的美国坦克，凭借可靠性与数量成为盟军主力。"
+  },
+  {
+    "id": "marder-iii-1942",
+    "name": "Marder III 坦克歼击车",
+    "country": "DEU",
+    "year": 1942,
+    "endYear": 1945,
+    "class": "tank-destroyer",
+    "status": "service",
+    "tier": "B",
+    "production": 1800,
+    "speed": {
+      "road": 38,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 30,
+      "hullSide": 15,
+      "hullRear": 15,
+      "turretFront": 20
+    },
+    "firepower": {
+      "gunName": "75mm PaK 40",
+      "caliberMm": 75,
+      "penetrationMm": 120,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 150,
+      "weightT": 11,
+      "rangeKm": 180
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "基于38(t)底盘",
+      "75mm反坦克炮",
+      "开放式战斗室"
+    ],
+    "image": {
+      "path": "images/tanks/marder-iii-1942.webp",
+      "caption": "Marder III 坦克歼击车 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Marder_III_坦克歼击车",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Marder III 坦克歼击车",
+        "url": "https://en.wikipedia.org/wiki/Marder_III_坦克歼击车"
+      }
+    ],
+    "description": "德国以38(t)底盘改装的坦克歼击车，强调反坦克火力。"
+  },
+  {
+    "id": "tiger-i-1942",
+    "name": "虎式重型坦克",
+    "nativeName": "Panzerkampfwagen VI Tiger I",
+    "country": "DEU",
+    "year": 1942,
+    "endYear": 1945,
+    "class": "heavy",
+    "status": "service",
+    "tier": "A",
+    "production": 1347,
+    "speed": {
+      "road": 38,
+      "offroad": 15
+    },
+    "armor": {
+      "hullFront": 100,
+      "hullSide": 80,
+      "hullRear": 80,
+      "turretFront": 100
+    },
+    "firepower": {
+      "gunName": "88mm KwK 36 L/56",
+      "caliberMm": 88,
+      "penetrationMm": 160,
+      "rateOfFireRpm": 6,
+      "ammoCapacity": 92
+    },
+    "mobility": {
+      "enginePowerHp": 650,
+      "weightT": 57,
+      "rangeKm": 140
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "无线电员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "88mm 高初速反坦克炮",
+      "垂直厚重装甲",
+      "后勤与燃油消耗负担沉重"
+    ],
+    "image": {
+      "path": "images/tanks/tiger-i-1942.webp",
+      "caption": "虎式重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Tiger_I",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Tiger I",
+        "url": "https://en.wikipedia.org/wiki/Tiger_I"
+      }
+    ],
+    "description": "纳粹德国二战重型坦克，以强大的火力与防护闻名。"
+  },
+  {
+    "id": "m18-hellcat-1943",
+    "name": "M18 地狱猫坦克歼击车",
+    "country": "USA",
+    "year": 1943,
+    "endYear": 1950,
+    "class": "tank-destroyer",
+    "status": "service",
+    "tier": "A",
+    "production": 2500,
+    "speed": {
+      "road": 88,
+      "offroad": 45
+    },
+    "armor": {
+      "hullFront": 20,
+      "hullSide": 12,
+      "hullRear": 12,
+      "turretFront": 25
+    },
+    "firepower": {
+      "gunName": "76mm M1",
+      "caliberMm": 76,
+      "penetrationMm": 150,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 400,
+      "weightT": 17.7,
+      "rangeKm": 300
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "极高公路速度",
+      "开放式炮塔",
+      "强调机动反坦克"
+    ],
+    "image": {
+      "path": "images/tanks/m18-hellcat-1943.webp",
+      "caption": "M18 地狱猫坦克歼击车 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M18_地狱猫坦克歼击车",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M18 地狱猫坦克歼击车",
+        "url": "https://en.wikipedia.org/wiki/M18_地狱猫坦克歼击车"
+      }
+    ],
+    "description": "美军二战坦克歼击车，以超高速度实施“打了就跑”战术。"
+  },
+  {
+    "id": "panther-1943",
+    "name": "豹式中型坦克",
+    "nativeName": "Panzerkampfwagen V Panther",
+    "country": "DEU",
+    "year": 1943,
+    "endYear": 1945,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 6000,
+    "speed": {
+      "road": 46,
+      "offroad": 24
+    },
+    "armor": {
+      "hullFront": 80,
+      "hullSide": 40,
+      "hullRear": 40,
+      "turretFront": 100
+    },
+    "firepower": {
+      "gunName": "75mm KwK 42 L/70",
+      "caliberMm": 75,
+      "penetrationMm": 150,
+      "rateOfFireRpm": 7
+    },
+    "mobility": {
+      "enginePowerHp": 700,
+      "weightT": 45,
+      "rangeKm": 200
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "无线电员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "大倾角首上装甲",
+      "高初速 75mm 炮",
+      "侧面装甲相对薄弱"
+    ],
+    "image": {
+      "path": "images/tanks/panther-1943.webp",
+      "caption": "豹式中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Panther_tank",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Panther tank",
+        "url": "https://en.wikipedia.org/wiki/Panther_tank"
+      }
+    ],
+    "description": "德国二战中期主力坦克，火力与正面防护优秀但机械可靠性一般。"
+  },
+  {
+    "id": "comet-1944",
+    "name": "彗星巡洋坦克",
+    "country": "GBR",
+    "year": 1944,
+    "endYear": 1950,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 1200,
+    "speed": {
+      "road": 51,
+      "offroad": 30
+    },
+    "armor": {
+      "hullFront": 101,
+      "hullSide": 63,
+      "hullRear": 32,
+      "turretFront": 102
+    },
+    "firepower": {
+      "gunName": "77mm HV",
+      "caliberMm": 77,
+      "penetrationMm": 145,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 600,
+      "weightT": 33,
+      "rangeKm": 250
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "英国二战后期巡洋坦克",
+      "77mm高初速炮",
+      "机动与火力平衡"
+    ],
+    "image": {
+      "path": "images/tanks/comet-1944.webp",
+      "caption": "彗星巡洋坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/彗星巡洋坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 彗星巡洋坦克",
+        "url": "https://en.wikipedia.org/wiki/彗星巡洋坦克"
+      }
+    ],
+    "description": "英国二战后期巡洋坦克，是克伦威尔的后继型号。"
+  },
+  {
+    "id": "hetzer-1944",
+    "name": "追猎者坦克歼击车",
+    "country": "DEU",
+    "year": 1944,
+    "endYear": 1945,
+    "class": "tank-destroyer",
+    "status": "service",
+    "tier": "A",
+    "production": 2000,
+    "speed": {
+      "road": 42,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 60,
+      "hullSide": 20,
+      "hullRear": 20,
+      "turretFront": 45
+    },
+    "firepower": {
+      "gunName": "75mm PaK 39",
+      "caliberMm": 75,
+      "penetrationMm": 100,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 150,
+      "weightT": 16,
+      "rangeKm": 180
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "低矮轮廓",
+      "悬置式火炮",
+      "基于38(t)底盘"
+    ],
+    "image": {
+      "path": "images/tanks/hetzer-1944.webp",
+      "caption": "追猎者坦克歼击车 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/追猎者坦克歼击车",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 追猎者坦克歼击车",
+        "url": "https://en.wikipedia.org/wiki/追猎者坦克歼击车"
+      }
+    ],
+    "description": "德国二战后期轻型坦克歼击车，以低矮外形提高生存性。"
+  },
+  {
+    "id": "is-2-1944",
+    "name": "IS-2 重型坦克",
+    "nativeName": "ИС-2",
+    "country": "URS",
+    "year": 1944,
+    "endYear": 1970,
+    "class": "heavy",
+    "status": "service",
+    "tier": "A",
+    "production": 3400,
+    "speed": {
+      "road": 37,
+      "offroad": 15
+    },
+    "armor": {
+      "hullFront": 120,
+      "hullSide": 90,
+      "hullRear": 60,
+      "turretFront": 100
+    },
+    "firepower": {
+      "gunName": "122mm D-25T",
+      "caliberMm": 122,
+      "penetrationMm": 160,
+      "rateOfFireRpm": 3,
+      "ammoCapacity": 28
+    },
+    "mobility": {
+      "enginePowerHp": 600,
+      "weightT": 46,
+      "rangeKm": 240
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "122mm 大口径火炮",
+      "低射速高破坏力",
+      "IS 系列重型坦克代表型号"
+    ],
+    "image": {
+      "path": "images/tanks/is-2-1944.webp",
+      "caption": "IS-2 重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/IS-2",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: IS-2",
+        "url": "https://en.wikipedia.org/wiki/IS-2"
+      }
+    ],
+    "description": "苏联二战后期重型坦克，用于突破德军坚固防线。"
+  },
+  {
+    "id": "su-100-1944",
+    "name": "SU-100 坦克歼击车",
+    "country": "URS",
+    "year": 1944,
+    "endYear": 1950,
+    "class": "tank-destroyer",
+    "status": "service",
+    "tier": "A",
+    "production": 3000,
+    "speed": {
+      "road": 48,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 75,
+      "hullSide": 45,
+      "hullRear": 45,
+      "turretFront": 45
+    },
+    "firepower": {
+      "gunName": "100mm D-10S",
+      "caliberMm": 100,
+      "penetrationMm": 180,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 500,
+      "weightT": 31.7,
+      "rangeKm": 300
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "T-34底盘",
+      "100mm反坦克炮",
+      "苏军后期主力歼击车"
+    ],
+    "image": {
+      "path": "images/tanks/su-100-1944.webp",
+      "caption": "SU-100 坦克歼击车 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/SU_100_坦克歼击车",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: SU-100 坦克歼击车",
+        "url": "https://en.wikipedia.org/wiki/SU_100_坦克歼击车"
+      }
+    ],
+    "description": "苏联基于T-34底盘的坦克歼击车，火力强大。"
+  },
+  {
+    "id": "is-3-1945",
+    "name": "IS-3 重型坦克",
+    "country": "URS",
+    "year": 1945,
+    "endYear": 1990,
+    "class": "heavy",
+    "status": "service",
+    "tier": "A",
+    "production": 2300,
+    "speed": {
+      "road": 37,
+      "offroad": 15
+    },
+    "armor": {
+      "hullFront": 110,
+      "hullSide": 80,
+      "hullRear": 60,
+      "turretFront": 220
+    },
+    "firepower": {
+      "gunName": "122mm D-25T",
+      "caliberMm": 122,
+      "penetrationMm": 160,
+      "rateOfFireRpm": 3
+    },
+    "mobility": {
+      "enginePowerHp": 600,
+      "weightT": 46.5,
+      "rangeKm": 220
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "尖锐龟壳型炮塔",
+      "红场阅兵亮相",
+      "厚重装甲"
+    ],
+    "image": {
+      "path": "images/tanks/is-3-1945.webp",
+      "caption": "IS-3 重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/IS_3_重型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: IS-3 重型坦克",
+        "url": "https://en.wikipedia.org/wiki/IS_3_重型坦克"
+      }
+    ],
+    "description": "苏联战后重型坦克，独特的尖顶炮塔极具辨识度。"
+  },
+  {
+    "id": "m26-pershing-1945",
+    "name": "M26 潘兴重型坦克",
+    "country": "USA",
+    "year": 1945,
+    "endYear": 1952,
+    "class": "heavy",
+    "status": "service",
+    "tier": "A",
+    "production": 1436,
+    "speed": {
+      "road": 40,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 102,
+      "hullSide": 76,
+      "hullRear": 50,
+      "turretFront": 114
+    },
+    "firepower": {
+      "gunName": "90mm M3",
+      "caliberMm": 90,
+      "penetrationMm": 150,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 500,
+      "weightT": 41.9,
+      "rangeKm": 250
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "美军二战末期重型坦克",
+      "90mm高初速炮",
+      "重点用于欧洲战场"
+    ],
+    "image": {
+      "path": "images/tanks/m26-pershing-1945.webp",
+      "caption": "M26 潘兴重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M26_潘兴重型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M26 潘兴重型坦克",
+        "url": "https://en.wikipedia.org/wiki/M26_潘兴重型坦克"
+      }
+    ],
+    "description": "美军为对抗德军重型坦克研制的重型坦克。"
+  },
+  {
+    "id": "t-54-1947",
+    "name": "T-54 中型坦克",
+    "country": "URS",
+    "year": 1947,
+    "endYear": 1990,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 35000,
+    "speed": {
+      "road": 48,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 120,
+      "hullSide": 80,
+      "hullRear": 60,
+      "turretFront": 200
+    },
+    "firepower": {
+      "gunName": "100mm D-10T",
+      "caliberMm": 100,
+      "penetrationMm": 180,
+      "rateOfFireRpm": 7
+    },
+    "mobility": {
+      "enginePowerHp": 520,
+      "weightT": 36,
+      "rangeKm": 400
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "苏联战后主力坦克",
+      "低矮轮廓",
+      "广泛出口"
+    ],
+    "image": {
+      "path": "images/tanks/t-54-1947.webp",
+      "caption": "T-54 中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T_54_中型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-54 中型坦克",
+        "url": "https://en.wikipedia.org/wiki/T_54_中型坦克"
+      }
+    ],
+    "description": "T-54/55 系列是冷战初期最具影响力的坦克之一。"
+  },
+  {
+    "id": "centurion-mk3-1948",
+    "name": "百夫长 Mk 3",
+    "nativeName": "Centurion Mk 3",
+    "country": "GBR",
+    "year": 1948,
+    "endYear": 1990,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 4400,
+    "speed": {
+      "road": 34,
+      "offroad": 17
+    },
+    "armor": {
+      "hullFront": 76,
+      "hullSide": 50,
+      "hullRear": 38,
+      "turretFront": 152
+    },
+    "firepower": {
+      "gunName": "83.4mm QF 20磅炮",
+      "caliberMm": 83.4,
+      "penetrationMm": 130,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 650,
+      "weightT": 48,
+      "rangeKm": 190
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "战后西方主力坦克",
+      "装甲与机动性平衡优秀",
+      "可升级性强，服役时间长"
+    ],
+    "image": {
+      "path": "images/tanks/centurion-mk3-1948.webp",
+      "caption": "百夫长 Mk 3 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Centurion_tank",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Centurion tank",
+        "url": "https://en.wikipedia.org/wiki/Centurion_tank"
+      }
+    ],
+    "description": "英国战后主战坦克先驱，在多场冲突中表现可靠。"
+  },
+  {
+    "id": "m41-walker-bulldog-1951",
+    "name": "M41 沃克斗牛犬",
+    "country": "USA",
+    "year": 1951,
+    "endYear": 1980,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 5500,
+    "speed": {
+      "road": 72,
+      "offroad": 40
+    },
+    "armor": {
+      "hullFront": 25,
+      "hullSide": 12,
+      "hullRear": 12,
+      "turretFront": 25
+    },
+    "firepower": {
+      "gunName": "76mm M32",
+      "caliberMm": 76,
+      "penetrationMm": 120,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 500,
+      "weightT": 23.5,
+      "rangeKm": 300
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "高机动轻型坦克",
+      "76mm炮",
+      "冷战早期侦察主力"
+    ],
+    "image": {
+      "path": "images/tanks/m41-walker-bulldog-1951.webp",
+      "caption": "M41 沃克斗牛犬 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M41_沃克斗牛犬",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M41 沃克斗牛犬",
+        "url": "https://en.wikipedia.org/wiki/M41_沃克斗牛犬"
+      }
+    ],
+    "description": "美国冷战初期轻型坦克，兼具速度与可观火力。"
+  },
+  {
+    "id": "m47-patton-1952",
+    "name": "M47 巴顿中型坦克",
+    "country": "USA",
+    "year": 1952,
+    "endYear": 1970,
+    "class": "medium",
+    "status": "service",
+    "tier": "A",
+    "production": 8600,
+    "speed": {
+      "road": 48,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 100,
+      "hullSide": 50,
+      "hullRear": 50,
+      "turretFront": 100
+    },
+    "firepower": {
+      "gunName": "90mm M36",
+      "caliberMm": 90,
+      "penetrationMm": 170,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 810,
+      "weightT": 44,
+      "rangeKm": 370
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "巴顿系列首型",
+      "装备测距仪",
+      "北约制式坦克"
+    ],
+    "image": {
+      "path": "images/tanks/m47-patton-1952.webp",
+      "caption": "M47 巴顿中型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M47_巴顿中型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M47 巴顿中型坦克",
+        "url": "https://en.wikipedia.org/wiki/M47_巴顿中型坦克"
+      }
+    ],
+    "description": "美国冷战初期中型坦克，巴顿系列的开山之作。"
+  },
+  {
+    "id": "pt-76-1952",
+    "name": "PT-76 水陆两栖坦克",
+    "country": "URS",
+    "year": 1952,
+    "endYear": 1990,
+    "class": "amphibious",
+    "status": "service",
+    "tier": "A",
+    "production": 12000,
+    "speed": {
+      "road": 44,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 14,
+      "hullSide": 10,
+      "hullRear": 8,
+      "turretFront": 16
+    },
+    "firepower": {
+      "gunName": "76mm D-56T",
+      "caliberMm": 76,
+      "penetrationMm": 80,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 240,
+      "weightT": 14.5,
+      "rangeKm": 370
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "水陆两栖轻型坦克",
+      "适合侦察与渡河",
+      "装甲薄弱"
+    ],
+    "image": {
+      "path": "images/tanks/pt-76-1952.webp",
+      "caption": "PT-76 水陆两栖坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/PT_76_水陆两栖坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: PT-76 水陆两栖坦克",
+        "url": "https://en.wikipedia.org/wiki/PT_76_水陆两栖坦克"
+      }
+    ],
+    "description": "苏联水陆两栖轻型坦克，广泛用于侦察与渡河作战。"
+  },
+  {
+    "id": "t-10-1954",
+    "name": "T-10 重型坦克",
+    "country": "URS",
+    "year": 1954,
+    "endYear": 1990,
+    "class": "heavy",
+    "status": "service",
+    "tier": "B",
+    "production": 8000,
+    "speed": {
+      "road": 42,
+      "offroad": 20
+    },
+    "armor": {
+      "hullFront": 120,
+      "hullSide": 80,
+      "hullRear": 60,
+      "turretFront": 250
+    },
+    "firepower": {
+      "gunName": "122mm D-25TA",
+      "caliberMm": 122,
+      "penetrationMm": 160,
+      "rateOfFireRpm": 4
+    },
+    "mobility": {
+      "enginePowerHp": 700,
+      "weightT": 50,
+      "rangeKm": 250
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "苏联最后的重型坦克系列",
+      "厚重装甲",
+      "后期型装自动装弹机"
+    ],
+    "image": {
+      "path": "images/tanks/t-10-1954.webp",
+      "caption": "T-10 重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T_10_重型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-10 重型坦克",
+        "url": "https://en.wikipedia.org/wiki/T_10_重型坦克"
+      }
+    ],
+    "description": "苏联最后一款量产重型坦克，用于对抗西方重型坦克。"
+  },
+  {
+    "id": "amx-13-1955",
+    "name": "AMX-13 轻型坦克",
+    "country": "FRA",
+    "year": 1955,
+    "endYear": 1980,
+    "class": "light",
+    "status": "service",
+    "tier": "A",
+    "production": 7700,
+    "speed": {
+      "road": 60,
+      "offroad": 35
+    },
+    "armor": {
+      "hullFront": 40,
+      "hullSide": 20,
+      "hullRear": 15,
+      "turretFront": 40
+    },
+    "firepower": {
+      "gunName": "75mm 摇摆式炮塔炮",
+      "caliberMm": 75,
+      "penetrationMm": 130,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 250,
+      "weightT": 15,
+      "rangeKm": 400
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "摇摆式炮塔",
+      "自动装弹机",
+      "轻型高机动"
+    ],
+    "image": {
+      "path": "images/tanks/amx-13-1955.webp",
+      "caption": "AMX-13 轻型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/AMX_13_轻型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: AMX-13 轻型坦克",
+        "url": "https://en.wikipedia.org/wiki/AMX_13_轻型坦克"
+      }
+    ],
+    "description": "法国战后轻型坦克，以独特的摇摆式炮塔著称。"
+  },
+  {
+    "id": "m103-1957",
+    "name": "M103 重型坦克",
+    "country": "USA",
+    "year": 1957,
+    "endYear": 1974,
+    "class": "heavy",
+    "status": "service",
+    "tier": "B",
+    "production": 300,
+    "speed": {
+      "road": 37,
+      "offroad": 17
+    },
+    "armor": {
+      "hullFront": 127,
+      "hullSide": 76,
+      "hullRear": 50,
+      "turretFront": 178
+    },
+    "firepower": {
+      "gunName": "120mm M58",
+      "caliberMm": 120,
+      "penetrationMm": 200,
+      "rateOfFireRpm": 4
+    },
+    "mobility": {
+      "enginePowerHp": 810,
+      "weightT": 56,
+      "rangeKm": 280
+    },
+    "crew": {
+      "count": 5,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "美军重型坦克",
+      "120mm炮",
+      "对峙 T-10"
+    ],
+    "image": {
+      "path": "images/tanks/m103-1957.webp",
+      "caption": "M103 重型坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M103_重型坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M103 重型坦克",
+        "url": "https://en.wikipedia.org/wiki/M103_重型坦克"
+      }
+    ],
+    "description": "美国冷战重型坦克，用于应对苏联重型坦克威胁。"
+  },
+  {
+    "id": "m60-patton-1960",
+    "name": "M60 巴顿主战坦克",
+    "country": "USA",
+    "year": 1960,
+    "endYear": 1990,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 15000,
+    "speed": {
+      "road": 48,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 180,
+      "hullSide": 75,
+      "hullRear": 50,
+      "turretFront": 180
+    },
+    "firepower": {
+      "gunName": "105mm M68",
+      "caliberMm": 105,
+      "penetrationMm": 250,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 750,
+      "weightT": 46,
+      "rangeKm": 500
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "美军第一代主战坦克",
+      "105mm线膛炮",
+      "北约广泛采用"
+    ],
+    "image": {
+      "path": "images/tanks/m60-patton-1960.webp",
+      "caption": "M60 巴顿主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M60_巴顿主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M60 巴顿主战坦克",
+        "url": "https://en.wikipedia.org/wiki/M60_巴顿主战坦克"
+      }
+    ],
+    "description": "美国第一代主战坦克，服役于多国军队。"
+  },
+  {
+    "id": "t-62-1961",
+    "name": "T-62 主战坦克",
+    "country": "URS",
+    "year": 1961,
+    "endYear": 1990,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 22000,
+    "speed": {
+      "road": 50,
+      "offroad": 30
+    },
+    "armor": {
+      "hullFront": 102,
+      "hullSide": 80,
+      "hullRear": 60,
+      "turretFront": 220
+    },
+    "firepower": {
+      "gunName": "115mm U-5TS",
+      "caliberMm": 115,
+      "penetrationMm": 250,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 700,
+      "weightT": 40,
+      "rangeKm": 450
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "首款量产滑膛炮坦克",
+      "可发射 APFSDS",
+      "低矮车体"
+    ],
+    "image": {
+      "path": "images/tanks/t-62-1961.webp",
+      "caption": "T-62 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T_62_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-62 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/T_62_主战坦克"
+      }
+    ],
+    "description": "苏联第二代主战坦克，率先采用滑膛炮与尾翼稳定脱壳穿甲弹。"
+  },
+  {
+    "id": "leopard-1-1965",
+    "name": "豹 1 主战坦克",
+    "country": "DEU",
+    "year": 1965,
+    "endYear": 2000,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 6000,
+    "speed": {
+      "road": 65,
+      "offroad": 40
+    },
+    "armor": {
+      "hullFront": 70,
+      "hullSide": 35,
+      "hullRear": 25,
+      "turretFront": 60
+    },
+    "firepower": {
+      "gunName": "105mm L7",
+      "caliberMm": 105,
+      "penetrationMm": 250,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 830,
+      "weightT": 40,
+      "rangeKm": 600
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "西方新一代主战坦克",
+      "高机动性",
+      "105mm L7炮"
+    ],
+    "image": {
+      "path": "images/tanks/leopard-1-1965.webp",
+      "caption": "豹 1 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/豹_1_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 豹 1 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/豹_1_主战坦克"
+      }
+    ],
+    "description": "西德首款 postwar 主战坦克，以机动性与视野著称。"
+  },
+  {
+    "id": "amx-30-1966",
+    "name": "AMX-30 主战坦克",
+    "country": "FRA",
+    "year": 1966,
+    "endYear": 2000,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 4000,
+    "speed": {
+      "road": 65,
+      "offroad": 40
+    },
+    "armor": {
+      "hullFront": 80,
+      "hullSide": 35,
+      "hullRear": 30,
+      "turretFront": 80
+    },
+    "firepower": {
+      "gunName": "105mm 线膛炮",
+      "caliberMm": 105,
+      "penetrationMm": 250,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 720,
+      "weightT": 36,
+      "rangeKm": 600
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "强调机动与火力",
+      "自动装弹机",
+      "核生化防护"
+    ],
+    "image": {
+      "path": "images/tanks/amx-30-1966.webp",
+      "caption": "AMX-30 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/AMX_30_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: AMX-30 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/AMX_30_主战坦克"
+      }
+    ],
+    "description": "法国战后主战坦克，以轻量化与高机动性为设计核心。"
+  },
+  {
+    "id": "chieftain-1966",
+    "name": "酋长主战坦克",
+    "country": "GBR",
+    "year": 1966,
+    "endYear": 1995,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 900,
+    "speed": {
+      "road": 44,
+      "offroad": 25
+    },
+    "armor": {
+      "hullFront": 150,
+      "hullSide": 80,
+      "hullRear": 50,
+      "turretFront": 200
+    },
+    "firepower": {
+      "gunName": "120mm L11",
+      "caliberMm": 120,
+      "penetrationMm": 300,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 750,
+      "weightT": 55,
+      "rangeKm": 400
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "极强正面防护",
+      "120mm线膛炮",
+      "以破甲弹为主"
+    ],
+    "image": {
+      "path": "images/tanks/chieftain-1966.webp",
+      "caption": "酋长主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/酋长主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 酋长主战坦克",
+        "url": "https://en.wikipedia.org/wiki/酋长主战坦克"
+      }
+    ],
+    "description": "英国主战坦克，强调正面防护与火炮威力。"
+  },
+  {
+    "id": "t-72-1973",
+    "name": "T-72 主战坦克",
+    "country": "URS",
+    "year": 1973,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 25000,
+    "speed": {
+      "road": 60,
+      "offroad": 35
+    },
+    "armor": {
+      "hullFront": 500,
+      "hullSide": 150,
+      "hullRear": 80,
+      "turretFront": 550
+    },
+    "firepower": {
+      "gunName": "125mm 2A46",
+      "caliberMm": 125,
+      "penetrationMm": 380,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 840,
+      "weightT": 44.5,
+      "rangeKm": 500
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "自动装弹机",
+      "复合装甲",
+      "广泛出口"
+    ],
+    "image": {
+      "path": "images/tanks/t-72-1973.webp",
+      "caption": "T-72 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T_72_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-72 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/T_72_主战坦克"
+      }
+    ],
+    "description": "苏联主力主战坦克，产量巨大并衍生众多型号。"
+  },
+  {
+    "id": "t-80-1976",
+    "name": "T-80 主战坦克",
+    "country": "URS",
+    "year": 1976,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 5000,
+    "speed": {
+      "road": 70,
+      "offroad": 45
+    },
+    "armor": {
+      "hullFront": 550,
+      "hullSide": 180,
+      "hullRear": 80,
+      "turretFront": 600
+    },
+    "firepower": {
+      "gunName": "125mm 2A46",
+      "caliberMm": 125,
+      "penetrationMm": 400,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 1000,
+      "weightT": 46,
+      "rangeKm": 450
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "燃气轮机动力",
+      "高机动性",
+      "接触-1反应装甲"
+    ],
+    "image": {
+      "path": "images/tanks/t-80-1976.webp",
+      "caption": "T-80 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T_80_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-80 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/T_80_主战坦克"
+      }
+    ],
+    "description": "苏联第三代主战坦克，以燃气轮机提供优异机动性。"
+  },
+  {
+    "id": "challenger-1-1983",
+    "name": "挑战者 1 主战坦克",
+    "country": "GBR",
+    "year": 1983,
+    "endYear": 2000,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 420,
+    "speed": {
+      "road": 55,
+      "offroad": 35
+    },
+    "armor": {
+      "hullFront": 500,
+      "hullSide": 150,
+      "hullRear": 80,
+      "turretFront": 600
+    },
+    "firepower": {
+      "gunName": "120mm L11A5",
+      "caliberMm": 120,
+      "penetrationMm": 350,
+      "rateOfFireRpm": 6
+    },
+    "mobility": {
+      "enginePowerHp": 1200,
+      "weightT": 62,
+      "rangeKm": 450
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "乔巴姆装甲",
+      "120mm线膛炮",
+      "海湾战争表现突出"
+    ],
+    "image": {
+      "path": "images/tanks/challenger-1-1983.webp",
+      "caption": "挑战者 1 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/挑战者_1_主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 挑战者 1 主战坦克",
+        "url": "https://en.wikipedia.org/wiki/挑战者_1_主战坦克"
+      }
+    ],
+    "description": "英国第三代主战坦克，以卓越防护著称。"
+  },
+  {
+    "id": "leopard-2a4-1985",
+    "name": "豹 2A4 主战坦克",
+    "nativeName": "Leopard 2A4",
+    "country": "DEU",
+    "year": 1985,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 2000,
+    "speed": {
+      "road": 68,
+      "offroad": 45
+    },
+    "armor": {
+      "hullFront": 600,
+      "hullSide": 150,
+      "hullRear": 80,
+      "turretFront": 700
+    },
+    "firepower": {
+      "gunName": "120mm Rheinmetall L55",
+      "caliberMm": 120,
+      "penetrationMm": 450,
+      "rateOfFireRpm": 8
+    },
+    "mobility": {
+      "enginePowerHp": 1500,
+      "weightT": 55,
+      "rangeKm": 550
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "DM 系列尾翼稳定脱壳穿甲弹",
+      "火力、机动与防护平衡优秀",
+      "广泛出口多国"
+    ],
+    "image": {
+      "path": "images/tanks/leopard-2a4-1985.webp",
+      "caption": "豹 2A4 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Leopard_2",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Leopard 2",
+        "url": "https://en.wikipedia.org/wiki/Leopard_2"
+      }
+    ],
+    "description": "德国第三代主战坦克，被公认为综合性能最均衡的型号之一。"
+  },
+  {
+    "id": "m1-abrams-1985",
+    "name": "M1 艾布拉姆斯",
+    "nativeName": "M1 Abrams",
+    "country": "USA",
+    "year": 1985,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 3000,
+    "speed": {
+      "road": 67,
+      "offroad": 40
+    },
+    "armor": {
+      "hullFront": 550,
+      "hullSide": 150,
+      "hullRear": 80,
+      "turretFront": 650
+    },
+    "firepower": {
+      "gunName": "105mm M68",
+      "caliberMm": 105,
+      "penetrationMm": 350,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 1500,
+      "weightT": 54,
+      "rangeKm": 450
+    },
+    "crew": {
+      "count": 4,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员",
+        "装填手"
+      ]
+    },
+    "features": [
+      "复合装甲",
+      "燃气轮机动力",
+      "早期型装备 105mm 线膛炮"
+    ],
+    "image": {
+      "path": "images/tanks/m1-abrams-1985.webp",
+      "caption": "M1 艾布拉姆斯 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/M1_Abrams",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: M1 Abrams",
+        "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+      }
+    ],
+    "description": "美国第三代主战坦克，早期 M1 型以 105mm 炮和燃气轮机为特色。"
+  },
+  {
+    "id": "t-90-1992",
+    "name": "T-90 主战坦克",
+    "nativeName": "Т-90",
+    "country": "RUS",
+    "year": 1992,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 2000,
+    "speed": {
+      "road": 60,
+      "offroad": 35
+    },
+    "armor": {
+      "hullFront": 550,
+      "hullSide": 160,
+      "hullRear": 80,
+      "turretFront": 650
+    },
+    "firepower": {
+      "gunName": "125mm 2A46M",
+      "caliberMm": 125,
+      "penetrationMm": 430,
+      "rateOfFireRpm": 7
+    },
+    "mobility": {
+      "enginePowerHp": 1000,
+      "weightT": 46,
+      "rangeKm": 550
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "接触-5 反应装甲",
+      "自动装弹机",
+      "Sosna 火控系统"
+    ],
+    "image": {
+      "path": "images/tanks/t-90-1992.webp",
+      "caption": "T-90 主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/T-90",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: T-90",
+        "url": "https://en.wikipedia.org/wiki/T-90"
+      }
+    ],
+    "description": "俄罗斯主战坦克，以紧凑车体、自动装弹机和复合防护著称。"
+  },
+  {
+    "id": "type-99-1999",
+    "name": "99式主战坦克",
+    "nativeName": "ZTZ-99",
+    "country": "CHN",
+    "year": 1999,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 1000,
+    "speed": {
+      "road": 65,
+      "offroad": 38
+    },
+    "armor": {
+      "hullFront": 600,
+      "hullSide": 180,
+      "hullRear": 90,
+      "turretFront": 700
+    },
+    "firepower": {
+      "gunName": "125mm 国产滑膛炮",
+      "caliberMm": 125,
+      "penetrationMm": 450,
+      "rateOfFireRpm": 7
+    },
+    "mobility": {
+      "enginePowerHp": 1200,
+      "weightT": 48,
+      "rangeKm": 500
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "复合装甲与反应装甲",
+      "自动装弹机",
+      "信息化火控系统"
+    ],
+    "image": {
+      "path": "images/tanks/type-99-1999.webp",
+      "caption": "99式主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Type_99_tank",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Type 99 tank",
+        "url": "https://en.wikipedia.org/wiki/Type_99_tank"
+      }
+    ],
+    "description": "中国第三代主战坦克，代表国产装甲车辆的信息化发展方向。"
+  },
+  {
+    "id": "type-10-2012",
+    "name": "10式主战坦克",
+    "country": "JPN",
+    "year": 2012,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 100,
+    "speed": {
+      "road": 70,
+      "offroad": 45
+    },
+    "armor": {
+      "hullFront": 650,
+      "hullSide": 180,
+      "hullRear": 90,
+      "turretFront": 700
+    },
+    "firepower": {
+      "gunName": "120mm L44",
+      "caliberMm": 120,
+      "penetrationMm": 480,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 1200,
+      "weightT": 48,
+      "rangeKm": 400
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "轻量化复合装甲",
+      "信息网络化",
+      "120mm滑膛炮"
+    ],
+    "image": {
+      "path": "images/tanks/type-10-2012.webp",
+      "caption": "10式主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/10式主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: 10式主战坦克",
+        "url": "https://en.wikipedia.org/wiki/10式主战坦克"
+      }
+    ],
+    "description": "日本国产第四代主战坦克，强调信息化与轻量化。"
+  },
+  {
+    "id": "k2-black-panther-2014",
+    "name": "K2 黑豹主战坦克",
+    "country": "KOR",
+    "year": 2014,
+    "class": "mbt",
+    "status": "service",
+    "tier": "A",
+    "production": 400,
+    "speed": {
+      "road": 70,
+      "offroad": 45
+    },
+    "armor": {
+      "hullFront": 700,
+      "hullSide": 200,
+      "hullRear": 100,
+      "turretFront": 800
+    },
+    "firepower": {
+      "gunName": "120mm L55",
+      "caliberMm": 120,
+      "penetrationMm": 500,
+      "rateOfFireRpm": 10
+    },
+    "mobility": {
+      "enginePowerHp": 1500,
+      "weightT": 55,
+      "rangeKm": 450
+    },
+    "crew": {
+      "count": 3,
+      "roles": [
+        "车长",
+        "炮手",
+        "驾驶员"
+      ]
+    },
+    "features": [
+      "主动防护系统",
+      "自动装弹机",
+      "先进火控与复合装甲"
+    ],
+    "image": {
+      "path": "images/tanks/k2-black-panther-2014.webp",
+      "caption": "K2 黑豹主战坦克 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/K2_黑豹主战坦克",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: K2 黑豹主战坦克",
+        "url": "https://en.wikipedia.org/wiki/K2_黑豹主战坦克"
+      }
+    ],
+    "description": "韩国国产主战坦克，代表其装甲工业的最高水平。"
+  }
+]

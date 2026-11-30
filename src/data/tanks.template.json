@@ -1,0 +1,43 @@
+{
+  "id": "example-tank-1900",
+  "name": "示例坦克",
+  "nativeName": "Example Tank",
+  "country": "GBR",
+  "year": 1900,
+  "endYear": 1920,
+  "class": "medium",
+  "status": "service",
+  "tier": "A",
+  "production": 100,
+  "speed": { "road": 30, "offroad": 15 },
+  "armor": {
+    "hullFront": 20,
+    "hullSide": 15,
+    "hullRear": 10,
+    "turretFront": 20,
+    "turretSide": 15,
+    "turretRear": 10
+  },
+  "firepower": {
+    "gunName": "示例炮",
+    "caliberMm": 50,
+    "penetrationMm": 40,
+    "rateOfFireRpm": 8,
+    "ammoCapacity": 60
+  },
+  "mobility": { "enginePowerHp": 100, "weightT": 10, "rangeKm": 100 },
+  "crew": { "count": 4, "roles": ["车长", "炮手", "驾驶员", "装填手"] },
+  "dimensions": { "lengthM": 5, "widthM": 2.5, "heightM": 2.3 },
+  "features": ["示例特点一", "示例特点二"],
+  "image": {
+    "path": "images/tanks/example-tank-1900.svg",
+    "caption": "示例图片说明",
+    "source": "https://commons.wikimedia.org/wiki/File:Example.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "作者"
+  },
+  "references": [
+    { "label": "Wikipedia: Example", "url": "https://en.wikipedia.org/wiki/Example" }
+  ],
+  "description": "一段简介。"
+}

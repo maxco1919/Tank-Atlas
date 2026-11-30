@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#ebe6d8"/>
+  <rect x="0" y="0" width="400" height="8" fill="#a8a293"/>
+  <g fill="#a8a293" opacity="0.9">
+    <rect x="70" y="180" width="260" height="38" rx="16"/>
+    <rect x="88" y="190" width="224" height="18" rx="8" fill="#d8d2c0"/>
+    <path d="M105 180 L120 130 L280 130 L310 180 Z"/>
+    <rect x="160" y="105" width="90" height="32" rx="10"/>
+    <rect x="240" y="114" width="115" height="9" rx="4"/>
+    <circle cx="122" cy="199" r="13" fill="#d8d2c0" stroke="#a8a293" stroke-width="5"/>
+    <circle cx="175" cy="199" r="13" fill="#d8d2c0" stroke="#a8a293" stroke-width="5"/>
+    <circle cx="228" cy="199" r="13" fill="#d8d2c0" stroke="#a8a293" stroke-width="5"/>
+    <circle cx="281" cy="199" r="13" fill="#d8d2c0" stroke="#a8a293" stroke-width="5"/>
+  </g>
+  <text x="200" y="258" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#23271d">坦克图鉴</text>
+  <text x="200" y="282" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#6b705f">图片加载失败 · 示意插图</text>
+</svg>
